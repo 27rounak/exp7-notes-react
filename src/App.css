@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #eef2f7; color: #1f2937; }
+.app { max-width: 640px; margin: 0 auto; padding: 32px 16px; }
+h1 { text-align: center; margin-top: 0; }
+
+.note-form { display: flex; flex-direction: column; gap: 10px; background: #fff;
+             padding: 16px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.note-form input, .note-form textarea { padding: 10px; border: 1px solid #9ca3af;
+             border-radius: 6px; font: inherit; }
+.form-buttons { display: flex; gap: 8px; }
+
+button { cursor: pointer; border: 1px solid #9ca3af; background: #fff; padding: 8px 14px;
+         border-radius: 6px; font: inherit; }
+button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
+button.danger { color: #b91c1c; border-color: #b91c1c; }
+
+.count { color: #6b7280; text-align: center; }
+.note-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+.note { background: #fff; padding: 14px 16px; border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+.note h2 { margin: 0 0 6px; font-size: 1.1rem; }
+.note p { margin: 0 0 10px; white-space: pre-wrap; }
+.note-buttons { display: flex; gap: 8px; }
